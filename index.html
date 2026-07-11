@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Mhiel Zaratan</title>
+    
+    <!-- Link to CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Google Fonts (optional but makes it look nice) -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    
+    <!-- ====== NAVIGATION ====== -->
+    <nav>
+        <div class="container nav-container">
+            <div class="logo">Portfolio</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <!-- Mobile menu button (hamburger) -->
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ====== HERO / HOME SECTION ====== -->
+    <section id="home" class="hero">
+        <div class="container hero-content">
+            <h1>Hi, I'm <span class="highlight">Mhiel</span></h1>
+            <p class="tagline">Web Developer | Designer | Computer Engineer</p>
+            <p class="bio">I build clean, modern, and responsive websites that solve real problems.</p>
+            <a href="#projects" class="btn">View My Work</a>
+        </div>
+    </section>
+
+    <!-- ====== ABOUT SECTION ====== -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2>About Me</h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>
+                        Hello! I'm Mhiel T. Zaratan, a Computer Engineering Student from SPCF. 
+                        I have a passion for creating beautiful, functional, and user-friendly websites.
+                    </p>
+                    <p>
+                        With 2 years of experience in web design and web development. I specialize in 
+                        PostgreSQL, Express, React.js, Node, and Tailwind CSS. I believe in writing clean code 
+                        and designing with the user in mind.
+                    </p>
+                    <div class="skills">
+                        <span>Tailwind CSS</span>
+                        <span>Laravel</span>
+                        <span>PostgreSQL</span>
+                        <span>React</span>
+                        <span>UI/UX Design</span>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <!-- Replace "profile.jpg" with your actual image file -->
+                    <img src="images/profile.jpg" alt="Your Name">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== PROJECTS SECTION ====== -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2>My Projects</h2>
+            <div class="project-grid">
+                
+                <!-- Project Card 1 -->
+                <div class="project-card">
+                    <img src="images/project1.jpg" alt="Project 1">
+                    <h3>Project Title 1</h3>
+                    <p>Hills of Glory Mabalacat Official Webpage</p>
+                    <a href="#" class="btn btn-small">View Project</a>
+                </div>
+                
+                <!-- Project Card 2 -->
+                <div class="project-card">
+                    <img src="images/project2.jpg" alt="Project 2">
+                    <h3>Project Title 2</h3>
+                    <p>"Leo" the Official Mascot of SPCF Engineering Department</p>
+                    <a href="#" class="btn btn-small">View Project</a>
+                </div>
+                
+                <!-- Project Card 3 -->
+                <div class="project-card">
+                    <img src="images/project3.jpg" alt="Project 3">
+                    <h3>Project Title 3</h3>
+                    <p>Architecture Planning and Room Design</p>
+                    <a href="#" class="btn btn-small">View Project</a>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== CONTACT SECTION ====== -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Get In Touch</h2>
+            <p class="contact-subtitle">Have a question or want to work together? Let's talk!</p>
+            
+            <form id="contactForm" class="contact-form">
+                <input type="text" id="name" placeholder="Your Name" required>
+                <input type="email" id="email" placeholder="Your Email" required>
+                <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+            
+            <p id="formStatus" class="form-status"></p>
+        </div>
+    </section>
+
+    <!-- ====== FOOTER ====== -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#">GitHub</a>
+                <a href="#">LinkedIn</a>
+                <a href="#">Twitter</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ====== JAVASCRIPT ====== -->
+    <script src="script.js"></script>
+
+</body>
+</html>
